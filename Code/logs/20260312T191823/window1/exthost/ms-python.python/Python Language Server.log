@@ -1,0 +1,65 @@
+2026-03-12 19:19:26.623 [info] Client: Pylance client (2026.1.1) started with python extension (2026.2.0)
+2026-03-12 19:19:27.064 [info] (16466): Server root directory: file:///home/domio/.vscode/extensions/ms-python.vscode-pylance-2026.1.1/dist
+2026-03-12 19:19:27.064 [info] (16466): Pylance language server 2026.1.1 (pyright version 1.1.408, commit 138238b4) starting
+2026-03-12 19:19:27.921 [info] (16466): Starting Mcp server id:3057 ...
+2026-03-12 19:27:02.016 [info] Client: Pylance client (2026.1.1) started with python extension (2026.4.0)
+2026-03-12 19:27:02.445 [info] (17702): Server root directory: file:///home/domio/.vscode/extensions/ms-python.vscode-pylance-2026.1.1/dist
+2026-03-12 19:27:02.445 [info] (17702): Pylance language server 2026.1.1 (pyright version 1.1.408, commit 138238b4) starting
+2026-03-12 19:27:02.452 [info] (17702): Starting service instance "Flow" for workspace "/home/domio/Documents/Flow"
+2026-03-12 19:27:03.234 [info] (17702): Loading background bundle file:///home/domio/.vscode/extensions/ms-python.vscode-pylance-2026.1.1/dist/copilot-background.bundle.js into file:///home/domio/Documents/Flow...
+2026-03-12 19:27:03.279 [info] (17702): Starting Mcp server id:3159 ...
+2026-03-12 19:27:03.325 [info] (17702): FG(Flow): Setting environmentName for service "Flow": "Python 3.12.3"
+2026-03-12 19:27:03.325 [info] (17702): FG(Flow): Setting pythonPath for service "Flow": "/usr/bin/python3"
+2026-03-12 19:27:03.325 [info] (17702): FG(Flow): No include entries specified; assuming /home/domio/Documents/Flow
+2026-03-12 19:27:03.326 [info] (17702): FG(Flow): Auto-excluding **/node_modules
+2026-03-12 19:27:03.326 [info] (17702): FG(Flow): Auto-excluding **/__pycache__
+2026-03-12 19:27:03.326 [info] (17702): FG(Flow): Auto-excluding **/.*
+2026-03-12 19:27:03.350 [info] (17702): FG(Flow): Assuming Python version 3.12.3.final.0
+2026-03-12 19:27:03.413 [info] (17702): [Editable Installs] Starting dynamic pth file resolution for Python: /usr/bin/python3
+2026-03-12 19:27:03.423 [info] (17702): [Editable Installs] No sandbox available for Python /usr/bin/python3. Dynamic pth file resolution requires Python 3.13 or later.
+2026-03-12 19:27:03.430 [info] (17702): FG(Flow): No source files found.
+2026-03-12 19:27:03.439 [info] (17702): Settings have not changed. Skipping update.
+2026-03-12 19:27:03.444 [info] (17702): Settings have not changed. Skipping update.
+2026-03-12 19:27:03.702 [info] (17702): PQ(Flow): Priority queue background worker(2) root directory: file:///home/domio/.vscode/extensions/ms-python.vscode-pylance-2026.1.1/dist
+2026-03-12 19:27:03.703 [info] (17702): PQ(Flow): Priority queue background worker(2) started
+2026-03-12 19:30:59.722 [info] Client: Pylance client (2026.1.1) started with python extension (2026.4.0)
+2026-03-12 19:31:00.157 [info] (19714): Server root directory: file:///home/domio/.vscode/extensions/ms-python.vscode-pylance-2026.1.1/dist
+2026-03-12 19:31:00.157 [info] (19714): Pylance language server 2026.1.1 (pyright version 1.1.408, commit 138238b4) starting
+2026-03-12 19:31:00.164 [info] (19714): Starting service instance "hello-world" for workspace "/home/domio/hello-world"
+2026-03-12 19:31:00.936 [info] (19714): Loading background bundle file:///home/domio/.vscode/extensions/ms-python.vscode-pylance-2026.1.1/dist/copilot-background.bundle.js into file:///home/domio/hello-world...
+2026-03-12 19:31:01.017 [info] (19714): Starting Mcp server id:3117 ...
+2026-03-12 19:31:01.031 [info] (19714): FG(hello-world): Setting environmentName for service "hello-world": "Python 3.12.3"
+2026-03-12 19:31:01.032 [info] (19714): FG(hello-world): Setting pythonPath for service "hello-world": "/usr/bin/python3"
+2026-03-12 19:31:01.032 [info] (19714): FG(hello-world): No include entries specified; assuming /home/domio/hello-world
+2026-03-12 19:31:01.033 [info] (19714): FG(hello-world): Auto-excluding **/node_modules
+2026-03-12 19:31:01.033 [info] (19714): FG(hello-world): Auto-excluding **/__pycache__
+2026-03-12 19:31:01.033 [info] (19714): FG(hello-world): Auto-excluding **/.*
+2026-03-12 19:31:01.054 [info] (19714): FG(hello-world): Assuming Python version 3.12.3.final.0
+2026-03-12 19:31:01.110 [info] (19714): [Editable Installs] Starting dynamic pth file resolution for Python: /usr/bin/python3
+2026-03-12 19:31:01.120 [info] (19714): [Editable Installs] No sandbox available for Python /usr/bin/python3. Dynamic pth file resolution requires Python 3.13 or later.
+2026-03-12 19:31:01.126 [info] (19714): FG(hello-world): No source files found.
+2026-03-12 19:31:01.128 [info] (19714): Settings have not changed. Skipping update.
+2026-03-12 19:31:01.139 [info] (19714): Settings have not changed. Skipping update.
+2026-03-12 19:31:01.410 [info] (19714): PQ(hello-world): Priority queue background worker(2) root directory: file:///home/domio/.vscode/extensions/ms-python.vscode-pylance-2026.1.1/dist
+2026-03-12 19:31:01.411 [info] (19714): PQ(hello-world): Priority queue background worker(2) started
+2026-03-12 19:32:19.717 [info] Client: Pylance client (2026.1.1) started with python extension (2026.4.0)
+2026-03-12 19:32:20.170 [info] (20672): Server root directory: file:///home/domio/.vscode/extensions/ms-python.vscode-pylance-2026.1.1/dist
+2026-03-12 19:32:20.170 [info] (20672): Pylance language server 2026.1.1 (pyright version 1.1.408, commit 138238b4) starting
+2026-03-12 19:32:20.184 [info] (20672): Starting service instance "Flow" for workspace "/home/domio/Documents/Flow"
+2026-03-12 19:32:20.968 [info] (20672): Loading background bundle file:///home/domio/.vscode/extensions/ms-python.vscode-pylance-2026.1.1/dist/copilot-background.bundle.js into file:///home/domio/Documents/Flow...
+2026-03-12 19:32:21.066 [info] (20672): Starting Mcp server id:3126 ...
+2026-03-12 19:32:21.081 [info] (20672): FG(Flow): Setting environmentName for service "Flow": "Python 3.12.3"
+2026-03-12 19:32:21.081 [info] (20672): FG(Flow): Setting pythonPath for service "Flow": "/usr/bin/python3"
+2026-03-12 19:32:21.081 [info] (20672): FG(Flow): No include entries specified; assuming /home/domio/Documents/Flow
+2026-03-12 19:32:21.082 [info] (20672): FG(Flow): Auto-excluding **/node_modules
+2026-03-12 19:32:21.082 [info] (20672): FG(Flow): Auto-excluding **/__pycache__
+2026-03-12 19:32:21.082 [info] (20672): FG(Flow): Auto-excluding **/.*
+2026-03-12 19:32:21.104 [info] (20672): FG(Flow): Assuming Python version 3.12.3.final.0
+2026-03-12 19:32:21.159 [info] (20672): [Editable Installs] Starting dynamic pth file resolution for Python: /usr/bin/python3
+2026-03-12 19:32:21.267 [info] (20672): [Editable Installs] No sandbox available for Python /usr/bin/python3. Dynamic pth file resolution requires Python 3.13 or later.
+2026-03-12 19:32:21.270 [info] (20672): FG(Flow): No source files found.
+2026-03-12 19:32:21.270 [info] (20672): Settings have not changed. Skipping update.
+2026-03-12 19:32:21.273 [info] (20672): Settings have not changed. Skipping update.
+2026-03-12 19:32:21.275 [info] (20672): Settings have not changed. Skipping update.
+2026-03-12 19:32:21.429 [info] (20672): PQ(Flow): Priority queue background worker(2) root directory: file:///home/domio/.vscode/extensions/ms-python.vscode-pylance-2026.1.1/dist
+2026-03-12 19:32:21.430 [info] (20672): PQ(Flow): Priority queue background worker(2) started

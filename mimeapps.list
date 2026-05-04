@@ -1,0 +1,23 @@
+[Default Applications]
+x-scheme-handler/http=userapp-Zen-OPRJM3.desktop
+x-scheme-handler/https=userapp-Zen-OPRJM3.desktop
+x-scheme-handler/chrome=userapp-Zen-OPRJM3.desktop
+text/html=userapp-Zen-OPRJM3.desktop
+application/x-extension-htm=userapp-Zen-OPRJM3.desktop
+application/x-extension-html=userapp-Zen-OPRJM3.desktop
+application/x-extension-shtml=userapp-Zen-OPRJM3.desktop
+application/xhtml+xml=userapp-Zen-OPRJM3.desktop
+application/x-extension-xhtml=userapp-Zen-OPRJM3.desktop
+application/x-extension-xht=userapp-Zen-OPRJM3.desktop
+
+[Added Associations]
+x-scheme-handler/http=userapp-Zen-OPRJM3.desktop;
+x-scheme-handler/https=userapp-Zen-OPRJM3.desktop;
+x-scheme-handler/chrome=userapp-Zen-OPRJM3.desktop;
+text/html=userapp-Zen-OPRJM3.desktop;
+application/x-extension-htm=userapp-Zen-OPRJM3.desktop;
+application/x-extension-html=userapp-Zen-OPRJM3.desktop;
+application/x-extension-shtml=userapp-Zen-OPRJM3.desktop;
+application/xhtml+xml=userapp-Zen-OPRJM3.desktop;
+application/x-extension-xhtml=userapp-Zen-OPRJM3.desktop;
+application/x-extension-xht=userapp-Zen-OPRJM3.desktop;

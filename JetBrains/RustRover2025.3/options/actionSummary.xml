@@ -1,0 +1,358 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="$Copy">
+      <i c="1" l="1768422116743" />
+    </e>
+    <e n="$Delete">
+      <i c="4" l="1775585314192" />
+    </e>
+    <e n="$Redo">
+      <i c="1" l="1773076276197" />
+    </e>
+    <e n="$SelectAll">
+      <i c="4" l="1773076739595" />
+    </e>
+    <e n="$Undo">
+      <i c="314" l="1775585256403" />
+    </e>
+    <e n="AllRunConfigurationsToggle">
+      <i c="1" l="1773428676922" />
+    </e>
+    <e n="Annotate">
+      <i c="1" l="1773123494389" />
+    </e>
+    <e n="Cargo.AttachCargoProject">
+      <i c="1" l="1775583127321" />
+    </e>
+    <e n="Cargo.RunCargoCommand">
+      <i c="2" l="1772993075032" />
+    </e>
+    <e n="Cargo.ShowSettings">
+      <i c="1" l="1773422168973" />
+    </e>
+    <e n="ChangeSignature">
+      <i c="7" l="1773150373843" />
+    </e>
+    <e n="ClassNameCompletion">
+      <i c="1" l="1773341727495" />
+    </e>
+    <e n="CloseContent">
+      <i c="4" l="1773085206441" />
+    </e>
+    <e n="Debug">
+      <i c="1" l="1772999354126" />
+    </e>
+    <e n="DeleteRunConfiguration">
+      <i c="1" l="1773428730708" />
+    </e>
+    <e n="EditSource">
+      <i c="1" l="1773339049178" />
+    </e>
+    <e n="EditorBackSpace">
+      <i c="2150" l="1775585250428" />
+    </e>
+    <e n="EditorChooseLookupItem">
+      <i c="37" l="1773573333110" />
+    </e>
+    <e n="EditorChooseLookupItemReplace">
+      <i c="551" l="1775585251922" />
+    </e>
+    <e n="EditorCopy">
+      <i c="55" l="1775585161205" />
+    </e>
+    <e n="EditorCut">
+      <i c="20" l="1773343383649" />
+    </e>
+    <e n="EditorDelete">
+      <i c="2" l="1773339033443" />
+    </e>
+    <e n="EditorDown">
+      <i c="6964" l="1775585203324" />
+    </e>
+    <e n="EditorDownWithSelection">
+      <i c="617" l="1773172569150" />
+    </e>
+    <e n="EditorEnter">
+      <i c="301" l="1775585170986" />
+    </e>
+    <e n="EditorEscape">
+      <i c="57" l="1775584957153" />
+    </e>
+    <e n="EditorIndentSelection">
+      <i c="2" l="1773240682602" />
+    </e>
+    <e n="EditorLeft">
+      <i c="4249" l="1775585228766" />
+    </e>
+    <e n="EditorLeftWithSelection">
+      <i c="1292" l="1775585231750" />
+    </e>
+    <e n="EditorLineEnd">
+      <i c="277" l="1775585228427" />
+    </e>
+    <e n="EditorLineEndWithSelection">
+      <i c="45" l="1775585196491" />
+    </e>
+    <e n="EditorLineStart">
+      <i c="34" l="1775584751006" />
+    </e>
+    <e n="EditorLineStartWithSelection">
+      <i c="95" l="1775585192026" />
+    </e>
+    <e n="EditorPageDown">
+      <i c="1" l="1773072803419" />
+    </e>
+    <e n="EditorPaste">
+      <i c="64" l="1775585172054" />
+    </e>
+    <e n="EditorPasteFromX11">
+      <i c="1" l="1773037388770" />
+    </e>
+    <e n="EditorRight">
+      <i c="2645" l="1775585229309" />
+    </e>
+    <e n="EditorRightWithSelection">
+      <i c="375" l="1775585193384" />
+    </e>
+    <e n="EditorScrollDown">
+      <i c="100" l="1772999455272" />
+    </e>
+    <e n="EditorScrollUp">
+      <i c="1" l="1772987412349" />
+    </e>
+    <e n="EditorSelectWord">
+      <i c="3" l="1772999193292" />
+    </e>
+    <e n="EditorTab">
+      <i c="24" l="1773259026637" />
+    </e>
+    <e n="EditorUp">
+      <i c="5342" l="1775585227910" />
+    </e>
+    <e n="EditorUpWithSelection">
+      <i c="491" l="1773428963271" />
+    </e>
+    <e n="ExternalSystem.ProjectRefreshAction">
+      <i c="2" l="1773422392349" />
+    </e>
+    <e n="Find">
+      <i c="16" l="1773428921348" />
+    </e>
+    <e n="FindNext">
+      <i c="1" l="1773084899047" />
+    </e>
+    <e n="Git.Commit.And.Push.Executor">
+      <i c="31" l="1773573391482" />
+    </e>
+    <e n="GotoAction">
+      <i c="1" l="1772999733683" />
+    </e>
+    <e n="GotoDeclaration">
+      <i c="35" l="1773423032963" />
+    </e>
+    <e n="GotoNextError">
+      <i c="4" l="1773083401678" />
+    </e>
+    <e n="GotoRelated">
+      <i c="1" l="1773150362988" />
+    </e>
+    <e n="GotoTypeDeclaration">
+      <i c="1" l="1773083425161" />
+    </e>
+    <e n="InsertInlineCompletionAction">
+      <i c="124" l="1775585212406" />
+    </e>
+    <e n="InsertInlineCompletionLineAction">
+      <i c="3" l="1773258384749" />
+    </e>
+    <e n="JumpToLastWindow">
+      <i c="3" l="1773150324850" />
+    </e>
+    <e n="NextTemplateVariable">
+      <i c="10" l="1773426551977" />
+    </e>
+    <e n="OpenFile">
+      <i c="2" l="1773234075517" />
+    </e>
+    <e n="ProblemsView.QuickFixes">
+      <i c="17" l="1773150487279" />
+    </e>
+    <e n="RedesignedRunConfigurationSelector">
+      <i c="21" l="1773573342617" />
+    </e>
+    <e n="Refactorings.QuickListPopupAction">
+      <i c="1" l="1773427454490" />
+    </e>
+    <e n="RenameElement">
+      <i c="11" l="1773426546280" />
+    </e>
+    <e n="ReplaceInPath">
+      <i c="1" l="1773427499333" />
+    </e>
+    <e n="Run">
+      <i c="1" l="1772999648395" />
+    </e>
+    <e n="RunAnything">
+      <i c="1" l="1773150724703" />
+    </e>
+    <e n="Rust.Build">
+      <i c="84" l="1775585292273" />
+    </e>
+    <e n="Rust.NewRustFile">
+      <i c="2" l="1773261439802" />
+    </e>
+    <e n="SaveAll">
+      <i c="851" l="1775585316827" />
+    </e>
+    <e n="SearchEverywhere">
+      <i c="15" l="1773428444714" />
+    </e>
+    <e n="ShowIntentionActions">
+      <i c="179" l="1775585027107" />
+    </e>
+    <e n="SmartSelect">
+      <i c="1" l="1773082970120" />
+    </e>
+    <e n="Table-selectNextColumn">
+      <i c="2" l="1772996424857" />
+    </e>
+    <e n="Terminal.CloseTab">
+      <i c="4" l="1773339151149" />
+    </e>
+    <e n="Terminal.CommandCompletion.InsertSuggestion">
+      <i c="9" l="1773434052513" />
+    </e>
+    <e n="Terminal.CommandCompletion.SelectSuggestionAbove">
+      <i c="1" l="1773171822651" />
+    </e>
+    <e n="Terminal.CommandCompletion.SelectSuggestionBelow">
+      <i c="4" l="1773434048542" />
+    </e>
+    <e n="Terminal.CopySelectedText">
+      <i c="8" l="1773434037433" />
+    </e>
+    <e n="Terminal.Escape">
+      <i c="3" l="1773343570648" />
+    </e>
+    <e n="Terminal.NewTab">
+      <i c="3" l="1773423488524" />
+    </e>
+    <e n="Terminal.Paste">
+      <i c="4" l="1773434040663" />
+    </e>
+    <e n="ToggleBookmark">
+      <i c="5" l="1773341734981" />
+    </e>
+    <e n="ToggleLineBreakpoint">
+      <i c="7" l="1775584278182" />
+    </e>
+    <e n="Tree-selectNext">
+      <i c="10" l="1773261525669" />
+    </e>
+    <e n="Tree-selectPrevious">
+      <i c="15" l="1773261525980" />
+    </e>
+    <e n="Vcs.ToggleAmendCommitMode">
+      <i c="6" l="1773171890453" />
+    </e>
+    <e n="WelcomeScreen.OpenDirectoryProject">
+      <i c="2" l="1773408422324" />
+    </e>
+    <e n="com.intellij.build.SuccessfulStepsToggleAction">
+      <i c="1" l="1773239861866" />
+    </e>
+    <e n="com.intellij.codeInsight.daemon.NavigateAction">
+      <i c="2" l="1772999932796" />
+    </e>
+    <e n="com.intellij.execution.actions.ExecutionTargetComboBoxAction$SelectTargetAction">
+      <i c="1" l="1768422092929" />
+    </e>
+    <e n="com.intellij.execution.impl.ConsoleViewImpl$HyperlinkNavigationAction">
+      <i c="1" l="1775584344041" />
+    </e>
+    <e n="com.intellij.execution.ui.RunToolbarPopupKt$createRunConfigurationWithInlines$1">
+      <i c="4" l="1773573343128" />
+    </e>
+    <e n="com.intellij.find.SearchReplaceComponent$CloseAction">
+      <i c="5" l="1773428896929" />
+    </e>
+    <e n="com.intellij.find.editorHeaderActions.NextOccurrenceAction">
+      <i c="41" l="1773428922830" />
+    </e>
+    <e n="com.intellij.find.editorHeaderActions.PrevOccurrenceAction">
+      <i c="18" l="1773428851648" />
+    </e>
+    <e n="com.intellij.ide.actions.EditSourceAction">
+      <i c="2" l="1773150831996" />
+    </e>
+    <e n="com.intellij.ide.actions.runAnything.ui.RunAnythingScrollingUtil$1">
+      <i c="2" l="1772993077118" />
+    </e>
+    <e n="com.intellij.ml.inline.completion.impl.MLCompletionNotifications$action$1">
+      <i c="1" l="1773426596424" />
+    </e>
+    <e n="com.intellij.openapi.actionSystem.DefaultActionGroup">
+      <i c="2" l="1773239861249" />
+    </e>
+    <e n="com.intellij.openapi.editor.impl.EditorMarkupModelImpl$TrafficLightAction">
+      <i c="9" l="1775584996089" />
+    </e>
+    <e n="com.intellij.openapi.fileEditor.impl.tabActions.CloseTab">
+      <i c="71" l="1773343573614" />
+    </e>
+    <e n="com.intellij.openapi.project.DumbAwareAction$SimpleDumbAwareAction">
+      <i c="17" l="1773428437708" />
+    </e>
+    <e n="com.intellij.openapi.ui.DialogWrapper$5">
+      <i c="4" l="1775583415814" />
+    </e>
+    <e n="com.intellij.openapi.ui.MasterDetailsComponent$MyActionGroupWrapper">
+      <i c="1" l="1772993623859" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.HideAction">
+      <i c="2" l="1772994056010" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.SquareAnActionButton">
+      <i c="153" l="1773573346557" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.customFrameDecorations.header.toolbar.MainMenuButton$ShowMenuAction">
+      <i c="3" l="1773427448454" />
+    </e>
+    <e n="com.intellij.platform.whatsNew.reaction.LikeReactionAction">
+      <i c="1" l="1768421802906" />
+    </e>
+    <e n="com.intellij.terminal.frontend.action.SendShortcutToTerminalAction">
+      <i c="686" l="1773573272432" />
+    </e>
+    <e n="com.intellij.ui.CommonActionsPanel$1">
+      <i c="2" l="1772996425290" />
+    </e>
+    <e n="com.intellij.ui.CommonActionsPanel$AddButton">
+      <i c="4" l="1773573295195" />
+    </e>
+    <e n="com.intellij.ui.CommonActionsPanel$RemoveButton">
+      <i c="3" l="1773573290343" />
+    </e>
+    <e n="com.intellij.ui.ScrollingUtil$ListMoveDownAction">
+      <i c="162" l="1773428435822" />
+    </e>
+    <e n="com.intellij.ui.ScrollingUtil$ListMoveUpAction">
+      <i c="20" l="1773428434223" />
+    </e>
+    <e n="com.intellij.ui.tabs.impl.JBTabsImpl$SelectNextAction">
+      <i c="1" l="1773573190852" />
+    </e>
+    <e n="com.intellij.ui.tabs.impl.JBTabsImpl$SelectPreviousAction">
+      <i c="2" l="1773082408831" />
+    </e>
+    <e n="com.intellij.xdebugger.impl.breakpoints.RemoveBreakpointGutterIconAction">
+      <i c="5" l="1775584279718" />
+    </e>
+    <e n="com.jetbrains.python.sdk.AddLocalInterpreterAction">
+      <i c="1" l="1772993623866" />
+    </e>
+    <e n="editRunConfigurations">
+      <i c="12" l="1773573275417" />
+    </e>
+  </component>
+</application>

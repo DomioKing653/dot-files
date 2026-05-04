@@ -1,0 +1,10 @@
+2026-03-12 19:18:23.747 [info] update#setState idle
+2026-03-12 19:18:53.751 [info] update#setState checking for updates
+2026-03-12 19:18:53.779 [info] update#setState idle
+2026-03-12 19:26:53.202 [info] Extension host with pid 15840 exited with code: 0, signal: unknown.
+2026-03-12 19:30:52.743 [info] Extension host with pid 17214 exited with code: 0, signal: unknown.
+2026-03-12 19:30:52.795 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 17199]: crashed with code 15 and reason 'killed'
+2026-03-12 19:32:16.346 [info] Extension host with pid 19246 exited with code: 0, signal: unknown.
+2026-03-12 19:32:16.417 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 19231]: crashed with code 15 and reason 'killed'
+2026-03-12 19:55:13.096 [info] Extension host with pid 20204 exited with code: 0, signal: unknown.
+2026-03-12 19:55:13.178 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 20190]: crashed with code 15 and reason 'killed'

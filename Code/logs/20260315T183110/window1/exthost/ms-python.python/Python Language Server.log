@@ -1,0 +1,24 @@
+2026-03-15 18:31:14.254 [info] Client: Pylance client (2026.1.1) started with python extension (2026.4.0)
+2026-03-15 18:31:14.767 [info] (19155): Server root directory: file:///home/domio/.vscode/extensions/ms-python.vscode-pylance-2026.1.1/dist
+2026-03-15 18:31:14.767 [info] (19155): Pylance language server 2026.1.1 (pyright version 1.1.408, commit 138238b4) starting
+2026-03-15 18:31:15.690 [info] (19155): Starting Mcp server id:3801 ...
+2026-03-15 18:31:43.620 [info] Client: Pylance client (2026.1.1) started with python extension (2026.4.0)
+2026-03-15 18:31:44.068 [info] (19684): Server root directory: file:///home/domio/.vscode/extensions/ms-python.vscode-pylance-2026.1.1/dist
+2026-03-15 18:31:44.069 [info] (19684): Pylance language server 2026.1.1 (pyright version 1.1.408, commit 138238b4) starting
+2026-03-15 18:31:44.079 [info] (19684): Starting service instance "Flow-AI" for workspace "/home/domio/Documents/Flow-AI"
+2026-03-15 18:31:44.891 [info] (19684): Loading background bundle file:///home/domio/.vscode/extensions/ms-python.vscode-pylance-2026.1.1/dist/copilot-background.bundle.js into file:///home/domio/Documents/Flow-AI...
+2026-03-15 18:31:44.969 [info] (19684): Starting Mcp server id:3607 ...
+2026-03-15 18:31:44.985 [info] (19684): FG(Flow-AI): Setting environmentName for service "Flow-AI": "Python 3.14.3 (homebrew)"
+2026-03-15 18:31:44.985 [info] (19684): FG(Flow-AI): Setting pythonPath for service "Flow-AI": "/home/linuxbrew/.linuxbrew/bin/python3"
+2026-03-15 18:31:44.986 [info] (19684): FG(Flow-AI): No include entries specified; assuming /home/domio/Documents/Flow-AI
+2026-03-15 18:31:44.986 [info] (19684): FG(Flow-AI): Auto-excluding **/node_modules
+2026-03-15 18:31:44.986 [info] (19684): FG(Flow-AI): Auto-excluding **/__pycache__
+2026-03-15 18:31:44.987 [info] (19684): FG(Flow-AI): Auto-excluding **/.*
+2026-03-15 18:31:45.013 [info] (19684): FG(Flow-AI): Assuming Python version 3.14.3.final.0
+2026-03-15 18:31:45.080 [info] (19684): [Editable Installs] Starting dynamic pth file resolution for Python: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:45.092 [info] (19684): [Editable Installs] No sandbox available for Python /home/linuxbrew/.linuxbrew/bin/python3. Dynamic pth file resolution requires Python 3.13 or later.
+2026-03-15 18:31:45.101 [info] (19684): FG(Flow-AI): No source files found.
+2026-03-15 18:31:45.111 [info] (19684): Settings have not changed. Skipping update.
+2026-03-15 18:31:45.115 [info] (19684): Settings have not changed. Skipping update.
+2026-03-15 18:31:45.374 [info] (19684): PQ(Flow-AI): Priority queue background worker(2) root directory: file:///home/domio/.vscode/extensions/ms-python.vscode-pylance-2026.1.1/dist
+2026-03-15 18:31:45.374 [info] (19684): PQ(Flow-AI): Priority queue background worker(2) started

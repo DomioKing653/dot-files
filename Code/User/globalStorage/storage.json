@@ -1,0 +1,93 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "f6b336fd4c401be64801006238f7d5db3c6928a6b4cf7e6cd9b1abdcc74997cd",
+    "telemetry.devDeviceId": "ff96d3c0-0c12-42ff-98e2-48ee48ee082c",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/domio/Documents/Flow-AI"
+            }
+        ],
+        "emptyWindows": [
+            {
+                "backupFolder": "1773595871187"
+            }
+        ]
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/domio/Documents/Flow": "__default__profile__",
+            "file:///home/domio/hello-world": "__default__profile__",
+            "file:///home/domio/Documents/Flow-AI": "__default__profile__"
+        },
+        "emptyWindows": {
+            "1773595871187": "__default__profile__"
+        }
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#1f1f1f",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#1f1f1f",
+            "editorBackground": "#1f1f1f",
+            "titleBarBackground": "#181818",
+            "titleBarBorder": "#2b2b2b",
+            "activityBarBackground": "#181818",
+            "activityBarBorder": "#2b2b2b",
+            "sideBarBackground": "#181818",
+            "sideBarBorder": "#2b2b2b",
+            "statusBarBackground": "#181818",
+            "statusBarBorder": "#2b2b2b",
+            "statusBarNoFolderBackground": "#1f1f1f"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 300,
+            "auxiliaryBarWidth": 300,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/domio/Documents/Flow-AI",
+            "backupPath": "/home/domio/.config/Code/Backups/ae17afbf1a6582f627a3d85f280c029c",
+            "uiState": {
+                "mode": 0,
+                "x": 0,
+                "y": 36,
+                "width": 2560,
+                "height": 1511
+            }
+        },
+        "openedWindows": []
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 300,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "d65e4e0b60fd56162089b4d0410f4ee9": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "5ff2386bc0857fabb4de3c77d02bd9de": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "cc940b8e90c33b0c8632d2853b224ee3": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                }
+            }
+        }
+    }
+}

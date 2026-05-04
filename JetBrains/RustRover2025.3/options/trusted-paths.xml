@@ -1,0 +1,19 @@
+<application>
+  <component name="Trusted.Paths">
+    <option name="TRUSTED_PROJECT_PATHS">
+      <map>
+        <entry key="$USER_HOME$/Documents" value="true" />
+        <entry key="$USER_HOME$/Documents/Code/Flare" value="true" />
+        <entry key="$USER_HOME$/Documents/Flare" value="true" />
+        <entry key="$USER_HOME$/Documents/Vertex" value="true" />
+      </map>
+    </option>
+  </component>
+  <component name="Trusted.Paths.Settings">
+    <option name="TRUSTED_PATHS">
+      <list>
+        <option value="$USER_HOME$/Documents" />
+      </list>
+    </option>
+  </component>
+</application>

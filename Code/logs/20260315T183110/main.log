@@ -1,0 +1,6 @@
+2026-03-15 18:31:10.285 [error] Invalid path provided: /home/domio/Documents/Flow, ENOENT: no such file or directory, stat '/home/domio/Documents/Flow'
+2026-03-15 18:31:10.405 [info] update#setState idle
+2026-03-15 18:31:40.315 [info] Extension host with pid 18602 exited with code: 0, signal: unknown.
+2026-03-15 18:31:40.408 [info] update#setState checking for updates
+2026-03-15 18:31:40.482 [info] update#setState idle
+2026-03-15 19:20:03.818 [info] Extension host with pid 19217 exited with code: 0, signal: unknown.

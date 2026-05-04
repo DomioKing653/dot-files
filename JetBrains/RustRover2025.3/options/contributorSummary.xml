@@ -1,0 +1,13 @@
+<application>
+  <component name="ContributorsLocalSummary">
+    <e id="FileSearchEverywhereContributor">
+      <i a="1" b="1" c="1773428451219" d="1773428437709" />
+    </e>
+    <e id="SymbolSearchEverywhereContributor">
+      <i a="2" c="1773426527441" />
+    </e>
+    <e id="TextSearchContributor">
+      <i a="10" c="1773426821469" />
+    </e>
+  </component>
+</application>

@@ -1,0 +1,56 @@
+[
+  {
+    "bindings": {
+      "ctrl-shift-w": null,
+      "ctrl-q": "pane::CloseActiveItem",
+      "ctrl-b": "workspace::ToggleLeftDock",
+
+      // Tabs
+      "ctrl-tab": "pane::ActivateNextItem",
+      "ctrl-shift-tab": "pane::ActivatePrevItem",
+
+      // Search / files
+      "ctrl-p": "file_finder::Toggle",
+      "ctrl-o": "projects::OpenRecent",
+      "ctrl-shift-o": "workspace::Open",
+
+      // Search in file
+      "ctrl-f": "vim::Search",
+
+      // AI / assistant
+      "ctrl-e": "workspace::ToggleRightDock",
+      "ctrl-shift-space": "copilot::Suggest",
+      "ctrl-[": "copilot::PreviousSuggestion",
+      "ctrl-]": "copilot::NextSuggestion",
+
+      // QUICK FIX (důležité)
+      "ctrl-.": "editor::ToggleCodeActions",
+
+      // BUILD / RUN (tvůj workflow)
+      "ctrl-f5": ["task::Spawn", { "task_name": "build" }],
+      "ctrl-f6": ["task::Spawn", { "task_name": "run" }],
+      "ctrl-f7": ["task::Spawn", { "task_name": "run-args" }],
+      "ctrl-f8": ["task::Spawn", { "task_name": "build-release" }]
+    }
+  },
+
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-w": "editor::DeleteToPreviousWordStart",
+      "ctrl-c": "editor::Copy",
+      "ctrl-v": "editor::Paste",
+      "ctrl-x": "editor::Cut",
+
+      "ctrl-up": "editor::AddSelectionAbove",
+      "ctrl-down": "editor::AddSelectionBelow"
+    }
+  },
+
+  {
+    "context": "vim_mode == insert",
+    "bindings": {
+      "ctrl-a": "vim::FirstNonWhitespace"
+    }
+  }
+]

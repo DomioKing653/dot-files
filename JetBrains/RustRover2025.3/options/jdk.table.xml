@@ -1,0 +1,28 @@
+<application>
+  <component name="ProjectJdkTable">
+    <jdk version="2">
+      <name value="Python 3.12 (Flare)" />
+      <type value="Python SDK" />
+      <version value="Python 3.12.3" />
+      <homePath value="$USER_HOME$/Documents/Flare/.venv/bin/python" />
+      <roots>
+        <classPath>
+          <root type="composite">
+            <root url="file:///usr/lib/python3.12" type="simple" />
+            <root url="file:///usr/lib/python3.12/lib-dynload" type="simple" />
+            <root url="file://$USER_HOME$/Documents/Flare/.venv/lib/python3.12/site-packages" type="simple" />
+            <root url="file://$USER_HOME$/.cache/JetBrains/RustRover2025.3/python_stubs/-660326962" type="simple" />
+            <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stdlib" type="simple" />
+          </root>
+        </classPath>
+        <sourcePath>
+          <root type="composite" />
+        </sourcePath>
+      </roots>
+      <additional ASSOCIATED_PROJECT_PATH="$USER_HOME$/Documents/Flare" SDK_UUID="be429efb-b664-4acc-9110-76ba82acee9c">
+        <setting name="FLAVOR_ID" value="VirtualEnvSdkFlavor" />
+        <setting name="FLAVOR_DATA" value="{}" />
+      </additional>
+    </jdk>
+  </component>
+</application>

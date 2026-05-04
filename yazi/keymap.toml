@@ -1,0 +1,49 @@
+[manager]
+
+keymap = [
+  { on = "j", run = "arrow down" },
+  { on = "k", run = "arrow up" },
+  { on = "h", run = "leave" },
+  { on = "l", run = "enter" },
+
+  # refresh
+  { on = "r", run = "refresh" },
+
+  # hidden files toggle
+  { on = ".", run = "hidden toggle" },
+
+  # Tab: switch between tabs (Shift+Tab goes back)
+  { on = "<Tab>",   run = "tab_switch  1 --relative", desc = "Next tab" },
+  { on = "<S-Tab>", run = "tab_switch -1 --relative", desc = "Prev tab" },
+
+  # t / W: open / close tab
+  { on = "t", run = "tab_create --current", desc = "New tab" },
+  { on = "W", run = "tab_close",            desc = "Close tab" },
+
+  # rename
+  { on = "F2", run = "rename" },
+
+  # COPY (F5)
+  { on = "F5", run = "yank" },
+
+  # MOVE (F6) — move to other tab's directory
+  { on = "F6", run = "plugin move-to-tab", desc = "Move to other tab" },
+
+  # MKDIR (F7)
+  { on = "F7", run = "create" },
+
+  # DELETE (F8)
+  { on = "F8", run = "remove" },
+
+  # open terminal here
+  { on = "T", run = 'shell "$SHELL"' },
+
+  # quit
+  { on = "q", run = "quit" },
+
+  # Total Commander: Enter opens file or enters directory
+  { on = "<Enter>", run = "open", desc = "Open file or enter directory" },
+
+  # Total Commander: Shift+E opens current folder in Neovim
+  { on = "E", run = 'shell --block "nvim ."', desc = "Open current folder in Neovim" }
+]

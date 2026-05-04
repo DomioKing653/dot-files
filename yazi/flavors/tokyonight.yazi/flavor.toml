@@ -1,0 +1,85 @@
+# [flavor]
+# Use the Tokyo Night colors
+[manager]
+cwd = { fg = "#7ad9ff" }
+
+# Highlighting
+hovered         = { bg = "#2f334d" }
+count           = { fg = "#16161e", bg = "#7aa2f7" }
+
+# Border
+border_symbol = "│"
+border_style  = { fg = "#3b4261" }
+
+[status]
+separator_open  = ""
+separator_close = ""
+
+# Mode
+mode_normal = { fg = "#15161e", bg = "#7aa2f7", bold = true }
+mode_select = { fg = "#15161e", bg = "#bb9af7", bold = true }
+mode_unset  = { fg = "#15161e", bg = "#f7768e", bold = true }
+
+# Progress
+progress_label  = { fg = "#c0caf5", bold = true }
+progress_normal = { fg = "#7aa2f7", bg = "#3b4261" }
+progress_error  = { fg = "#f7768e", bg = "#3b4261" }
+
+# Permissions
+permissions_t = { fg = "#7aa2f7" }
+permissions_r = { fg = "#e0af68" }
+permissions_w = { fg = "#f7768e" }
+permissions_x = { fg = "#9ece6a" }
+permissions_s = { fg = "#414868" }
+
+[input]
+border   = { fg = "#7aa2f7" }
+title    = {}
+value    = {}
+selected = { reversed = true }
+
+[select]
+border   = { fg = "#7aa2f7" }
+active   = { fg = "#bb9af7" }
+inactive = {}
+
+[tasks]
+border  = { fg = "#7aa2f7" }
+title   = {}
+hovered = { bg = "#2f334d" }
+
+[which]
+mask            = { bg = "#2f334d" }
+cand            = { fg = "#7dcfff" }
+rest            = { fg = "#414868" }
+desc            = { fg = "#bb9af7" }
+separator       = " ➜ "
+separator_style = { fg = "#444b6a" }
+
+[help]
+on      = { fg = "#7dcfff" }
+exec    = { fg = "#bb9af7" }
+desc    = { fg = "#a9b1d6" }
+hovered = { bg = "#2f334d" }
+footer  = { fg = "#16161e", bg = "#c0caf5" }
+
+[filetype]
+rules = [
+	{ mime = "image/*", fg = "#7dcfff" },
+	{ mime = "video/*", fg = "#e0af68" },
+	{ mime = "audio/*", fg = "#e0af68" },
+	{ mime = "application/zip", fg = "#bb9af7" },
+	{ mime = "application/gzip", fg = "#bb9af7" },
+	{ mime = "application/x-tar", fg = "#bb9af7" },
+	{ mime = "application/x-bzip", fg = "#bb9af7" },
+	{ mime = "application/x-bzip2", fg = "#bb9af7" },
+	{ mime = "application/x-7z-compressed", fg = "#bb9af7" },
+	{ mime = "application/x-rar", fg = "#bb9af7" },
+	{ mime = "application/x-xz", fg = "#bb9af7" },
+	{ name = "*.conf", fg = "#e0af68" },
+	{ name = "*.toml", fg = "#e0af68" },
+	{ name = "*.yaml", fg = "#e0af68" },
+	{ name = "*.yml", fg = "#e0af68" },
+	{ name = "*.json", fg = "#e0af68" },
+	{ name = "*.md", fg = "#e0af68" },
+]

@@ -1,0 +1,65 @@
+[desktop-monitor-0]
+nemo-icon-view-keep-aligned=true
+nemo-icon-view-auto-layout=true
+nemo-icon-view-layout-timestamp=1777905226
+desktop-grid-adjust=149;100;
+
+[MAIN.volume]
+nemo-icon-position=97,13
+monitor=0
+icon-scale=1
+nemo-icon-position-timestamp=1775759597
+
+[Nový svazek.volume]
+nemo-icon-position=86,138
+monitor=0
+icon-scale=1
+nemo-icon-position-timestamp=1767991256
+
+[246 GB Volume.volume]
+nemo-icon-position-timestamp=1774472741
+nemo-icon-position=97,13
+monitor=0
+icon-scale=1
+
+[ESD-USB.volume]
+nemo-icon-position=97,13
+monitor=0
+icon-scale=1
+nemo-icon-position-timestamp=1768312973
+
+[HP.volume]
+nemo-icon-position=97,13
+monitor=0
+icon-scale=1
+nemo-icon-position-timestamp=1769973177
+
+[AE9C-9DA3.volume]
+nemo-icon-position=97,13
+monitor=0
+icon-scale=1
+nemo-icon-position-timestamp=1772718774
+
+[63 GB Volume.volume]
+nemo-icon-position=97,13
+monitor=0
+icon-scale=1
+nemo-icon-position-timestamp=1776624938
+
+[ADATA UFD.volume]
+nemo-icon-position=97,13
+monitor=0
+icon-scale=1
+nemo-icon-position-timestamp=1773513321
+
+[LINUX MINT.volume]
+nemo-icon-position=97,13
+monitor=0
+icon-scale=1
+nemo-icon-position-timestamp=1775757486
+
+[SAMSUNG Android.volume]
+nemo-icon-position=97,13
+monitor=0
+icon-scale=1
+nemo-icon-position-timestamp=1775758309

@@ -1,0 +1,43 @@
+2026-03-12 19:18:26.211 [info] Started local extension host with pid 15840.
+2026-03-12 19:18:26.240 [info] Started initializing default profile extensions in extensions installation folder. file:///home/domio/.vscode/extensions
+2026-03-12 19:18:26.415 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/domio/.vscode/extensions
+2026-03-12 19:18:26.988 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-12 19:18:27.039 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-03-12 19:18:30.605 [info] [perf] Render performance baseline is 136ms
+2026-03-12 19:20:15.850 [error] [File Watcher ('parcel')] Unexpected error: Permission denied (EUNKNOWN) (path: /)
+2026-03-12 19:20:15.853 [error] [File Watcher (universal)] Permission denied
+2026-03-12 19:26:53.924 [info] Started local extension host with pid 17214.
+2026-03-12 19:26:54.593 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-12 19:26:54.671 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-03-12 19:26:56.559 [info] Auto updating outdated extensions. ms-python.python
+2026-03-12 19:26:56.740 [info] [perf] Render performance baseline is 138ms
+2026-03-12 19:27:15.065 [error] [Extension Host] EntryNotFound (FileSystemError): Error: ENOENT: no such file or directory, stat '/usr/share/max/modular.cfg'
+	at zo._handleError (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:494:21363)
+	at Object.stat (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:494:19063)
+	at async fileExists (/home/domio/.vscode/extensions/modular-mojotools.vscode-mojo-26.2.0/out/extension.js:62965:18)
+	at async PythonEnvironmentManager.findActiveSDK (/home/domio/.vscode/extensions/modular-mojotools.vscode-mojo-26.2.0/out/extension.js:63555:9)
+	at async PythonEnvironmentManager.getActiveSDK (/home/domio/.vscode/extensions/modular-mojotools.vscode-mojo-26.2.0/out/extension.js:63576:22)
+	at async MojoLSPManager.tryStartLanguageClient (/home/domio/.vscode/extensions/modular-mojotools.vscode-mojo-26.2.0/out/extension.js:62410:17)
+2026-03-12 19:28:25.026 [error] An unknown error occurred. Please consult the log for more details.
+2026-03-12 19:30:53.453 [info] Started local extension host with pid 19246.
+2026-03-12 19:30:54.060 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-12 19:30:54.134 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-03-12 19:30:56.253 [info] [perf] Render performance baseline is 137ms
+2026-03-12 19:31:31.418 [error] [Extension Host] EntryNotFound (FileSystemError): Error: ENOENT: no such file or directory, stat '/usr/share/max/modular.cfg'
+	at zo._handleError (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:494:21363)
+	at Object.stat (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:494:19063)
+	at async fileExists (/home/domio/.vscode/extensions/modular-mojotools.vscode-mojo-26.2.0/out/extension.js:62965:18)
+	at async PythonEnvironmentManager.findActiveSDK (/home/domio/.vscode/extensions/modular-mojotools.vscode-mojo-26.2.0/out/extension.js:63555:9)
+	at async PythonEnvironmentManager.getActiveSDK (/home/domio/.vscode/extensions/modular-mojotools.vscode-mojo-26.2.0/out/extension.js:63576:22)
+	at async MojoLSPManager.tryStartLanguageClient (/home/domio/.vscode/extensions/modular-mojotools.vscode-mojo-26.2.0/out/extension.js:62410:17)
+2026-03-12 19:32:17.155 [info] Started local extension host with pid 20204.
+2026-03-12 19:32:18.293 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-12 19:32:18.382 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-03-12 19:32:18.721 [error] [Extension Host] EntryNotFound (FileSystemError): Error: ENOENT: no such file or directory, stat '/usr/share/max/modular.cfg'
+	at zo._handleError (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:494:21363)
+	at Object.stat (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:494:19063)
+	at async fileExists (/home/domio/.vscode/extensions/modular-mojotools.vscode-mojo-26.2.0/out/extension.js:62965:18)
+	at async PythonEnvironmentManager.findActiveSDK (/home/domio/.vscode/extensions/modular-mojotools.vscode-mojo-26.2.0/out/extension.js:63555:9)
+	at async PythonEnvironmentManager.getActiveSDK (/home/domio/.vscode/extensions/modular-mojotools.vscode-mojo-26.2.0/out/extension.js:63576:22)
+	at async MojoLSPManager.tryStartLanguageClient (/home/domio/.vscode/extensions/modular-mojotools.vscode-mojo-26.2.0/out/extension.js:62410:17)
+2026-03-12 19:32:19.992 [info] [perf] Render performance baseline is 137ms

@@ -1,0 +1,23 @@
+2026-03-15 18:31:12.702 [info] Environment discovery is managed by the Python Environments extension (ms-python.vscode-python-envs). Check the "Python Environments" output channel for environment-specific logs.
+2026-03-15 18:31:12.748 [info] [test-by-project] Activating project-based testing mode
+2026-03-15 18:31:12.748 [info] Native locator: Refresh started
+2026-03-15 18:31:12.749 [info] [test-by-project] Subscribed to Python project changes
+2026-03-15 18:31:13.342 [info] Active interpreter [global]:  /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:13.346 [info] Native locator: Refresh finished in 598 ms
+2026-03-15 18:31:15.621 [info] Starting Pylance language server.
+2026-03-15 18:31:42.203 [info] Environment discovery is managed by the Python Environments extension (ms-python.vscode-python-envs). Check the "Python Environments" output channel for environment-specific logs.
+2026-03-15 18:31:42.237 [info] [test-by-project] Activating project-based testing mode
+2026-03-15 18:31:42.237 [info] [test-by-project] Discovering projects for workspace: /home/domio/Documents/Flow-AI
+2026-03-15 18:31:42.237 [info] Native locator: Refresh started
+2026-03-15 18:31:42.237 [info] [test-by-project] Found 1 total Python projects from API
+2026-03-15 18:31:42.237 [info] [test-by-project] Filtered to 1 projects in workspace
+2026-03-15 18:31:42.237 [info] [test-by-project] Creating adapter for: Flow-AI at file:///home/domio/Documents/Flow-AI
+2026-03-15 18:31:42.273 [info] Native locator: Refresh started
+2026-03-15 18:31:42.634 [info] [test-by-project] Registered 1 project(s) for /home/domio/Documents/Flow-AI
+2026-03-15 18:31:42.635 [info] [test-by-project] Activated 1 project(s) for /home/domio/Documents/Flow-AI
+2026-03-15 18:31:42.635 [info] [test-by-project] Subscribed to Python project changes
+2026-03-15 18:31:42.736 [info] Native locator: Refresh finished in 500 ms
+2026-03-15 18:31:42.745 [info] > pyenv which python
+2026-03-15 18:31:42.745 [info] cwd: .
+2026-03-15 18:31:42.756 [info] Active interpreter [/home/domio/Documents/Flow-AI]:  /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:44.900 [info] Starting Pylance language server.

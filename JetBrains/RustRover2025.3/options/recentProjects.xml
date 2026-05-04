@@ -1,0 +1,57 @@
+<application>
+  <component name="RecentProjectsManager">
+    <option name="additionalInfo">
+      <map>
+        <entry key="$USER_HOME$/Documents/Code/Flare">
+          <value>
+            <RecentProjectMetaInfo frameTitle="Flare – VM.md" projectWorkspaceId="38GN7z6x440bEfrJaRVnQrMG08a">
+              <option name="activationTimestamp" value="1773339591750" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="RR-253.29346.361" />
+              <option name="buildTimestamp" value="1768294500000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="4" />
+              </option>
+              <frame x="0" y="36" width="2560" height="1511" extendedState="6" />
+              <option name="productionCode" value="RR" />
+              <option name="projectOpenTimestamp" value="1773234084051" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/Documents/Flare">
+          <value>
+            <RecentProjectMetaInfo frameTitle="Flare – sort_objs.rs" projectWorkspaceId="38GN7z6x440bEfrJaRVnQrMG08a">
+              <option name="activationTimestamp" value="1773408260678" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="RR-253.29346.361" />
+              <option name="buildTimestamp" value="1768294500000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="4" />
+              </option>
+              <frame x="0" y="36" width="2560" height="1511" extendedState="6" />
+              <option name="productionCode" value="RR" />
+              <option name="projectOpenTimestamp" value="1773341722988" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/Documents/Vertex">
+          <value>
+            <RecentProjectMetaInfo frameTitle="Vertex – byte_code.rs" opened="true" projectWorkspaceId="38GN7z6x440bEfrJaRVnQrMG08a">
+              <option name="activationTimestamp" value="1775585342193" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="RR-253.29346.361" />
+              <option name="buildTimestamp" value="1768294500000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="4" />
+              </option>
+              <frame x="0" y="36" width="2560" height="1511" extendedState="6" />
+              <option name="productionCode" value="RR" />
+              <option name="projectOpenTimestamp" value="1773408437948" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="lastOpenedProject" value="$USER_HOME$/Documents/Vertex" />
+  </component>
+</application>

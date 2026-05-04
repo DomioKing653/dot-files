@@ -1,0 +1,13 @@
+[Number]
+NumberOfWindows=1
+
+[WindowProperties1]
+2560x1600 screen: Height=480
+2560x1600 screen: Width=640
+2560x1600 screen: XPosition=0
+2560x1600 screen: YPosition=0
+ClassName=Krusader
+ObjectName=MainWindow#1
+State=AAAA/wAAAAD9AAAAAAAAAAAAAAAAAAAABAAAAAQAAAAIAAAACPwAAAAA
+ToolBarsMovable=Disabled
+eDP-1=eDP-1

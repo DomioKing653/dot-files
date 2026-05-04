@@ -1,0 +1,8 @@
+<application>
+  <component name="UsagesStatistic">
+    <system-event-id recorder="TRACE" id="330" />
+    <system-event-id recorder="MP" id="252" />
+    <system-event-id recorder="FUS" id="155471" />
+    <system-event-id recorder="ML" id="5469" />
+  </component>
+</application>

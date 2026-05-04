@@ -1,0 +1,16 @@
+2026-03-15 18:31:11.261 [info] Started local extension host with pid 18602.
+2026-03-15 18:31:11.723 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-15 18:31:11.982 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-03-15 18:31:14.077 [info] [perf] Render performance baseline is 141ms
+2026-03-15 18:31:40.941 [info] Started local extension host with pid 19217.
+2026-03-15 18:31:41.697 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-15 18:31:41.892 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-03-15 18:31:43.638 [info] [perf] Render performance baseline is 135ms
+2026-03-15 18:32:04.040 [error] [Extension Host] EntryNotFound (FileSystemError): Error: ENOENT: no such file or directory, stat '/home/linuxbrew/.linuxbrew/opt/python@3.14/share/max/modular.cfg'
+	at zo._handleError (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:494:21363)
+	at Object.stat (file:///usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:494:19063)
+	at async fileExists (/home/domio/.vscode/extensions/modular-mojotools.vscode-mojo-26.2.0/out/extension.js:62965:18)
+	at async PythonEnvironmentManager.findActiveSDK (/home/domio/.vscode/extensions/modular-mojotools.vscode-mojo-26.2.0/out/extension.js:63555:9)
+	at async PythonEnvironmentManager.getActiveSDK (/home/domio/.vscode/extensions/modular-mojotools.vscode-mojo-26.2.0/out/extension.js:63576:22)
+	at async MojoLSPManager.tryStartLanguageClient (/home/domio/.vscode/extensions/modular-mojotools.vscode-mojo-26.2.0/out/extension.js:62410:17)
+2026-03-15 18:35:04.717 [error] An unknown error occurred. Please consult the log for more details.

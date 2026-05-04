@@ -1,0 +1,21 @@
+<application>
+  <component name="libraryTable">
+    <library name="Python 3.12 (Flare) interpreter library">
+      <CLASSES>
+        <root url="file:///usr/lib/python3.12" />
+        <root url="file:///usr/lib/python3.12/lib-dynload" />
+        <root url="file://$USER_HOME$/Documents/Flare/.venv/lib/python3.12/site-packages" />
+        <root url="file://$USER_HOME$/.cache/JetBrains/RustRover2025.3/python_stubs/-660326962" />
+        <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stdlib" />
+      </CLASSES>
+      <JAVADOC />
+      <SOURCES>
+        <root url="file:///usr/lib/python3.12" />
+        <root url="file:///usr/lib/python3.12/lib-dynload" />
+        <root url="file://$USER_HOME$/Documents/Flare/.venv/lib/python3.12/site-packages" />
+        <root url="file://$USER_HOME$/.cache/JetBrains/RustRover2025.3/python_stubs/-660326962" />
+        <root url="file://$APPLICATION_PLUGINS_DIR$/python-ce/helpers/typeshed/stdlib" />
+      </SOURCES>
+    </library>
+  </component>
+</application>

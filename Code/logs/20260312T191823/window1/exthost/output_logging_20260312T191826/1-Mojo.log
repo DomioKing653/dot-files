@@ -1,0 +1,11 @@
+["INFO" - 7:19:25 PM] 
+=============================
+Activating the Mojo Extension
+=============================
+
+["INFO" - 7:19:25 PM] MojoContext activated.
+["INFO" - 7:19:25 PM] Starting RPC server
+["INFO" - 7:19:25 PM] Attempting to create the RPC server with port 12355
+["INFO" - 7:19:25 PM] Mojo extension initialized.
+["INFO" - 7:19:25 PM] Python environment has changed, reloading SDK
+["INFO" - 7:19:25 PM] Restarting language server due to SDK change

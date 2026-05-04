@@ -1,0 +1,42 @@
+["INFO" - 7:32:18 PM] 
+=============================
+Activating the Mojo Extension
+=============================
+
+["INFO" - 7:32:18 PM] MojoContext activated.
+["INFO" - 7:32:18 PM] Starting RPC server
+["INFO" - 7:32:18 PM] Attempting to create the RPC server with port 12355
+["INFO" - 7:32:18 PM] Mojo extension initialized.
+["INFO" - 7:32:18 PM] Loading MAX SDK information from Python environment
+["INFO" - 7:32:18 PM] Found Python environment at /usr/bin/python3
+["INFO" - 7:32:18 PM] {
+  "internal": {
+    "path": "/usr/bin/python3",
+    "id": "/usr/bin/python3",
+    "executable": {
+      "uri": {
+        "$mid": 1,
+        "path": "/usr/bin/python3",
+        "scheme": "file"
+      },
+      "bitness": "64-bit",
+      "sysPrefix": "/usr"
+    },
+    "version": {
+      "sysVersion": "3.12.3.final.0",
+      "major": 3,
+      "minor": 12,
+      "micro": 3
+    },
+    "tools": []
+  },
+  "id": "/usr/bin/python3"
+}
+["INFO" - 7:32:18 PM] Python environment '/usr/bin/python3' does not have a modular.cfg file; assuming wheel installation.
+["ERROR" - 7:32:18 PM] Missing path /usr/bin/mojo-lsp-server in venv.
+["ERROR" - 7:32:18 PM] Missing path /usr/lib/python3.12/site-packages/modular/lib/libMojoLLDB.so in venv.
+["ERROR" - 7:32:18 PM] Missing path /usr/bin/mblack in venv.
+["ERROR" - 7:32:18 PM] Missing path /usr/bin/lldb-dap in venv.
+["ERROR" - 7:32:18 PM] Missing path /usr/lib/python3.12/site-packages/modular/lib/lldb-visualizers in venv.
+["ERROR" - 7:32:18 PM] Missing path /usr/bin/mojo-lldb in venv.
+["ERROR" - 7:32:18 PM] Missing path /usr/lib/python3.12/site-packages/modular/bin/mojo in venv.

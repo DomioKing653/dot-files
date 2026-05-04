@@ -1,0 +1,19 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="Register">
+      <i c="1" l="1773341209411" />
+    </e>
+    <e n="ShowSettings">
+      <i c="1" l="1773341276947" />
+    </e>
+    <e n="com.intellij.ide.plugins.PluginManagerConfigurablePanel$8">
+      <i c="1" l="1773341298549" />
+    </e>
+    <e n="com.intellij.ide.plugins.newui.TabbedPaneHeaderComponent$3">
+      <i c="1" l="1773341295028" />
+    </e>
+    <e n="com.intellij.ide.startup.importSettings.chooser.productChooser.JbChooserAction">
+      <i c="1" l="1773341191073" />
+    </e>
+  </component>
+</application>

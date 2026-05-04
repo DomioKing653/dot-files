@@ -1,0 +1,170 @@
+2026-03-15 18:31:12.703 [info] Python-envs extension version: 1.22.0
+2026-03-15 18:31:12.703 [info] 
+=== Python Envs Configuration Levels ===
+2026-03-15 18:31:12.703 [info] {
+  "section": "Python Envs Configuration Levels",
+  "defaultEnvManager": {
+    "workspaceFolderValue": "undefined",
+    "workspaceValue": "undefined",
+    "globalValue": "undefined",
+    "defaultValue": "ms-python.python:venv"
+  },
+  "defaultPackageManager": {
+    "workspaceFolderValue": "undefined",
+    "workspaceValue": "undefined",
+    "globalValue": "undefined",
+    "defaultValue": "ms-python.python:pip"
+  }
+}
+2026-03-15 18:31:12.703 [info] [pet] Starting Python Locator /home/domio/.vscode/extensions/ms-python.vscode-python-envs-1.22.0-linux-x64/python-env-tools/bin/pet server
+2026-03-15 18:31:12.713 [warning] No workspace folders found for relative search path: ./**/.venv
+2026-03-15 18:31:12.714 [info] [pet] configure: Sending configuration update: {"workspaceDirectories":[],"environmentDirectories":[],"pipenvExecutable":"pipenv","poetryExecutable":"poetry","cacheDirectory":"/home/domio/.config/Code/User/globalStorage/ms-python.vscode-python-envs/pythonLocator"}
+2026-03-15 18:31:12.776 [info] Discovered env: /usr/bin/python3
+2026-03-15 18:31:12.879 [info] Discovered env: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:12.881 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":74,"breakdown":{"GlobalVirtualEnvs":0,"Locators":70,"Path":74,"Workspaces":0},"locators":{"Conda":62,"Homebrew":68,"LinuxGlobal":46,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-03-15 18:31:12.958 [info] Resolved environment during PET refresh: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:12.958 [warning] No workspace folders found for relative search path: ./**/.venv
+2026-03-15 18:31:12.959 [info] Conda not found, turning off conda features. [Error: Conda not found
+	at F (/home/domio/.vscode/extensions/ms-python.vscode-python-envs-1.22.0-linux-x64/dist/extension.js:2:586347)
+	at async L (/home/domio/.vscode/extensions/ms-python.vscode-python-envs-1.22.0-linux-x64/dist/extension.js:2:586472)
+	at async t.registerCondaFeatures (/home/domio/.vscode/extensions/ms-python.vscode-python-envs-1.22.0-linux-x64/dist/extension.js:2:604805)
+	at async t.safeRegister (/home/domio/.vscode/extensions/ms-python.vscode-python-envs-1.22.0-linux-x64/dist/extension.js:2:280272)
+	at async Promise.all (index 1)
+	at async Immediate.<anonymous> (/home/domio/.vscode/extensions/ms-python.vscode-python-envs-1.22.0-linux-x64/dist/extension.js:2:727568)]
+2026-03-15 18:31:12.982 [info] Discovered env: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:12.996 [info] Resolved environment during PET refresh: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:13.000 [info] Discovered env: /usr/bin/python3
+2026-03-15 18:31:13.016 [warning] No workspace folders found for relative search path: ./**/.venv
+2026-03-15 18:31:13.016 [info] Pipenv not found
+2026-03-15 18:31:13.016 [info] Pipenv not found, turning off pipenv features. If you have pipenv installed in a non-standard location, set the "python.pipenvPath" setting.
+2026-03-15 18:31:13.016 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":54,"breakdown":{"GlobalVirtualEnvs":0,"Locators":39,"Path":54,"Workspaces":0},"locators":{"Conda":35,"Homebrew":20,"LinuxGlobal":38,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-03-15 18:31:13.035 [info] Discovered env: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:13.052 [info] Resolved environment during PET refresh: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:13.057 [info] Discovered env: /usr/bin/python3
+2026-03-15 18:31:13.073 [warning] No workspace folders found for relative search path: ./**/.venv
+2026-03-15 18:31:13.073 [info] Poetry not found, turning off poetry features.
+2026-03-15 18:31:13.073 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":55,"breakdown":{"GlobalVirtualEnvs":0,"Locators":40,"Path":55,"Workspaces":0},"locators":{"Conda":34,"Homebrew":16,"LinuxGlobal":38,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-03-15 18:31:13.092 [info] Discovered env: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:13.109 [info] Resolved environment during PET refresh: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:13.114 [info] Discovered env: /usr/bin/python3
+2026-03-15 18:31:13.135 [warning] No workspace folders found for relative search path: ./**/.venv
+2026-03-15 18:31:13.135 [info] Pyenv not found, turning off pyenv features.
+2026-03-15 18:31:13.136 [info] [interpreterSelection] Applying initial environment selection for 0 workspace folder(s)
+2026-03-15 18:31:13.139 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":55,"breakdown":{"GlobalVirtualEnvs":0,"Locators":39,"Path":55,"Workspaces":0},"locators":{"Conda":33,"Homebrew":17,"LinuxGlobal":38,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-03-15 18:31:13.148 [info] [interpreterSelection] global: Python 3.14.3 (homebrew) (source: autoDiscovery)
+2026-03-15 18:31:13.153 [info] Python API: Changed environment from undefined to Python 3.14.3 (homebrew) for: global
+2026-03-15 18:31:13.153 [info] Internal: Changed environment from undefined to Python 3.14.3 (homebrew) for: global
+2026-03-15 18:31:13.158 [info] Discovered env: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:13.176 [info] Resolved environment during PET refresh: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:13.181 [info] Discovered env: /usr/bin/python3
+2026-03-15 18:31:13.231 [warning] No workspace folders found for relative search path: ./**/.venv
+2026-03-15 18:31:13.233 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":57,"breakdown":{"GlobalVirtualEnvs":0,"Locators":41,"Path":57,"Workspaces":0},"locators":{"Conda":35,"Homebrew":16,"LinuxGlobal":40,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-03-15 18:31:13.253 [info] Discovered env: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:13.269 [info] Resolved environment during PET refresh: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:13.273 [info] Discovered env: /usr/bin/python3
+2026-03-15 18:31:13.288 [warning] No workspace folders found for relative search path: ./**/.venv
+2026-03-15 18:31:13.289 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":52,"breakdown":{"GlobalVirtualEnvs":0,"Locators":38,"Path":52,"Workspaces":0},"locators":{"Conda":34,"Homebrew":17,"LinuxGlobal":37,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-03-15 18:31:13.306 [info] Discovered env: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:13.321 [info] Resolved environment during PET refresh: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:13.327 [info] Discovered env: /usr/bin/python3
+2026-03-15 18:31:13.349 [info] Environment discovery complete: 2 environments found (Global: 2)
+2026-03-15 18:31:13.349 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":51,"breakdown":{"GlobalVirtualEnvs":0,"Locators":37,"Path":51,"Workspaces":0},"locators":{"Conda":33,"Homebrew":15,"LinuxGlobal":36,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-03-15 18:31:13.350 [info] Python API: Changed environment from Python 3.14.3 (homebrew) to Python 3.14.3 (homebrew) for: global
+2026-03-15 18:31:13.350 [info] Internal: Changed environment from Python 3.14.3 (homebrew) to Python 3.14.3 (homebrew) for: global
+2026-03-15 18:31:42.213 [info] Python-envs extension version: 1.22.0
+2026-03-15 18:31:42.213 [info] 
+=== Python Envs Configuration Levels ===
+2026-03-15 18:31:42.213 [info] {
+  "section": "Python Envs Configuration Levels",
+  "defaultEnvManager": {
+    "workspaceFolderValue": "undefined",
+    "workspaceValue": "undefined",
+    "globalValue": "undefined",
+    "defaultValue": "ms-python.python:venv"
+  },
+  "defaultPackageManager": {
+    "workspaceFolderValue": "undefined",
+    "workspaceValue": "undefined",
+    "globalValue": "undefined",
+    "defaultValue": "ms-python.python:pip"
+  }
+}
+2026-03-15 18:31:42.213 [info] [pet] Starting Python Locator /home/domio/.vscode/extensions/ms-python.vscode-python-envs-1.22.0-linux-x64/python-env-tools/bin/pet server
+2026-03-15 18:31:42.217 [info] [pet] configure: Sending configuration update: {"workspaceDirectories":["/home/domio/Documents/Flow-AI"],"environmentDirectories":["/home/domio/Documents/Flow-AI/**/.venv"],"pipenvExecutable":"pipenv","poetryExecutable":"poetry","cacheDirectory":"/home/domio/.config/Code/User/globalStorage/ms-python.vscode-python-envs/pythonLocator"}
+2026-03-15 18:31:42.272 [error] [pet] [2m   0.080240169s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/home/domio/Documents/Flow-AI/.pixi/envs/default", trying slower approach
+
+2026-03-15 18:31:42.384 [info] Discovered env: /home/domio/Documents/Flow-AI/.pixi/envs/default/bin/python
+2026-03-15 18:31:42.386 [info] Discovered env: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:42.387 [info] Discovered env: /usr/bin/python3
+2026-03-15 18:31:42.388 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":49,"breakdown":{"GlobalVirtualEnvs":0,"Locators":41,"Path":48,"Workspaces":10},"locators":{"Conda":35,"Homebrew":26,"LinuxGlobal":39,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-03-15 18:31:42.393 [info] Resolved environment during PET refresh: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:42.395 [info] Conda not found, turning off conda features. [Error: Conda not found
+	at F (/home/domio/.vscode/extensions/ms-python.vscode-python-envs-1.22.0-linux-x64/dist/extension.js:2:586347)
+	at async L (/home/domio/.vscode/extensions/ms-python.vscode-python-envs-1.22.0-linux-x64/dist/extension.js:2:586472)
+	at async t.registerCondaFeatures (/home/domio/.vscode/extensions/ms-python.vscode-python-envs-1.22.0-linux-x64/dist/extension.js:2:604805)
+	at async t.safeRegister (/home/domio/.vscode/extensions/ms-python.vscode-python-envs-1.22.0-linux-x64/dist/extension.js:2:280272)
+	at async Promise.all (index 1)
+	at async Immediate.<anonymous> (/home/domio/.vscode/extensions/ms-python.vscode-python-envs-1.22.0-linux-x64/dist/extension.js:2:727568)]
+2026-03-15 18:31:42.454 [error] [pet] [2m   0.206367212s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/home/domio/Documents/Flow-AI/.pixi/envs/default", trying slower approach
+
+2026-03-15 18:31:42.457 [info] Discovered env: /home/domio/Documents/Flow-AI/.pixi/envs/default/bin/python
+2026-03-15 18:31:42.457 [info] Discovered env: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:42.458 [info] Discovered env: /usr/bin/python3
+2026-03-15 18:31:42.460 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":42,"breakdown":{"GlobalVirtualEnvs":0,"Locators":35,"Path":42,"Workspaces":5},"locators":{"Conda":31,"Homebrew":21,"LinuxGlobal":34,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-03-15 18:31:42.463 [info] Resolved environment during PET refresh: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:42.464 [info] Pipenv not found
+2026-03-15 18:31:42.464 [info] Pipenv not found, turning off pipenv features. If you have pipenv installed in a non-standard location, set the "python.pipenvPath" setting.
+2026-03-15 18:31:42.472 [error] [pet] [2m   0.274570057s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/home/domio/Documents/Flow-AI/.pixi/envs/default", trying slower approach
+
+2026-03-15 18:31:42.478 [info] Discovered env: /home/domio/Documents/Flow-AI/.pixi/envs/default/bin/python
+2026-03-15 18:31:42.487 [info] Discovered env: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:42.500 [info] Resolved environment during PET refresh: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:42.505 [info] Discovered env: /usr/bin/python3
+2026-03-15 18:31:42.522 [info] Pyenv not found, turning off pyenv features.
+2026-03-15 18:31:42.522 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":56,"breakdown":{"GlobalVirtualEnvs":0,"Locators":39,"Path":56,"Workspaces":4},"locators":{"Conda":34,"Homebrew":21,"LinuxGlobal":38,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-03-15 18:31:42.524 [error] [pet] [2m   0.332373643s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/home/domio/Documents/Flow-AI/.pixi/envs/default", trying slower approach
+
+2026-03-15 18:31:42.527 [info] Discovered env: /home/domio/Documents/Flow-AI/.pixi/envs/default/bin/python
+2026-03-15 18:31:42.540 [info] Discovered env: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:42.555 [info] Resolved environment during PET refresh: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:42.561 [info] Discovered env: /usr/bin/python3
+2026-03-15 18:31:42.576 [info] Poetry not found, turning off poetry features.
+2026-03-15 18:31:42.577 [info] [interpreterSelection] Applying initial environment selection for 1 workspace folder(s)
+2026-03-15 18:31:42.577 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":52,"breakdown":{"GlobalVirtualEnvs":0,"Locators":38,"Path":52,"Workspaces":4},"locators":{"Conda":32,"Homebrew":16,"LinuxGlobal":36,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-03-15 18:31:42.579 [error] [pet] [2m   0.387394717s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/home/domio/Documents/Flow-AI/.pixi/envs/default", trying slower approach
+
+2026-03-15 18:31:42.583 [info] Discovered env: /home/domio/Documents/Flow-AI/.pixi/envs/default/bin/python
+2026-03-15 18:31:42.599 [info] Discovered env: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:42.612 [info] Resolved environment during PET refresh: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:42.617 [info] Discovered env: /usr/bin/python3
+2026-03-15 18:31:42.634 [info] [SYS_SET] scope=/home/domio/Documents/Flow-AI, project=/home/domio/Documents/Flow-AI, normalizedKey=/home/domio/Documents/Flow-AI, env=Python 3.14.3 (homebrew)-y42an2a0zv
+2026-03-15 18:31:42.635 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":53,"breakdown":{"GlobalVirtualEnvs":0,"Locators":39,"Path":52,"Workspaces":5},"locators":{"Conda":33,"Homebrew":20,"LinuxGlobal":37,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-03-15 18:31:42.637 [info] Python API: Changed environment from undefined to Python 3.14.3 (homebrew) for: /home/domio/Documents/Flow-AI
+2026-03-15 18:31:42.637 [info] Internal: Changed environment from undefined to Python 3.14.3 (homebrew) for: /home/domio/Documents/Flow-AI
+2026-03-15 18:31:42.637 [error] [pet] [2m   0.445665036s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/home/domio/Documents/Flow-AI/.pixi/envs/default", trying slower approach
+
+2026-03-15 18:31:42.637 [info] [interpreterSelection] Flow-AI: Python 3.14.3 (homebrew) (source: autoDiscovery)
+2026-03-15 18:31:42.641 [info] Discovered env: /home/domio/Documents/Flow-AI/.pixi/envs/default/bin/python
+2026-03-15 18:31:42.642 [info] [interpreterSelection] global: Python 3.14.3 (homebrew) (source: autoDiscovery)
+2026-03-15 18:31:42.652 [info] Environment discovery complete: 2 environments found (Global: 2)
+2026-03-15 18:31:42.652 [info] Python API: Changed environment from undefined to Python 3.14.3 (homebrew) for: global
+2026-03-15 18:31:42.652 [info] Internal: Changed environment from undefined to Python 3.14.3 (homebrew) for: global
+2026-03-15 18:31:42.659 [info] Discovered env: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:42.670 [info] Resolved environment during PET refresh: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:42.674 [info] Discovered env: /usr/bin/python3
+2026-03-15 18:31:42.690 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":50,"breakdown":{"GlobalVirtualEnvs":0,"Locators":38,"Path":50,"Workspaces":5},"locators":{"Conda":33,"Homebrew":20,"LinuxGlobal":36,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-03-15 18:31:42.693 [error] [pet] [2m   0.501346854s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/home/domio/Documents/Flow-AI/.pixi/envs/default", trying slower approach
+
+2026-03-15 18:31:42.696 [info] Discovered env: /home/domio/Documents/Flow-AI/.pixi/envs/default/bin/python
+2026-03-15 18:31:42.712 [info] Discovered env: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:42.724 [info] Resolved environment during PET refresh: /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:31:42.727 [info] Discovered env: /usr/bin/python3
+2026-03-15 18:31:42.737 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":43,"breakdown":{"GlobalVirtualEnvs":0,"Locators":36,"Path":43,"Workspaces":5},"locators":{"Conda":32,"Homebrew":20,"LinuxGlobal":34,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-03-15 18:31:42.759 [info] Python API: Changed environment from Python 3.14.3 (homebrew) to Python 3.14.3 (homebrew) for: /home/domio/Documents/Flow-AI
+2026-03-15 18:31:42.759 [info] Internal: Changed environment from Python 3.14.3 (homebrew) to Python 3.14.3 (homebrew) for: /home/domio/Documents/Flow-AI
+2026-03-15 18:31:44.910 [info] Python API: Changed environment from Python 3.14.3 (homebrew) to Python 3.14.3 (homebrew) for: global
+2026-03-15 18:31:44.910 [info] Internal: Changed environment from Python 3.14.3 (homebrew) to Python 3.14.3 (homebrew) for: global
+2026-03-15 18:32:04.009 [info] Resolved Python Environment /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:32:04.015 [info] Resolved Python Environment /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:34:59.118 [info] Resolved Python Environment /home/linuxbrew/.linuxbrew/bin/python3
+2026-03-15 18:34:59.124 [info] Resolved Python Environment /home/linuxbrew/.linuxbrew/bin/python3

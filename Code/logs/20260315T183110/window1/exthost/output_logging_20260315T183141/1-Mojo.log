@@ -1,0 +1,45 @@
+["INFO" - 6:31:42 PM] 
+=============================
+Activating the Mojo Extension
+=============================
+
+["INFO" - 6:31:42 PM] MojoContext activated.
+["INFO" - 6:31:42 PM] Starting RPC server
+["INFO" - 6:31:42 PM] Attempting to create the RPC server with port 12355
+["INFO" - 6:31:42 PM] Mojo extension initialized.
+["INFO" - 6:31:42 PM] Python environment has changed, reloading SDK
+["INFO" - 6:31:42 PM] Restarting language server due to SDK change
+["INFO" - 6:32:04 PM] Loading MAX SDK information from Python environment
+["INFO" - 6:32:04 PM] Found Python environment at /home/linuxbrew/.linuxbrew/bin/python3
+["INFO" - 6:32:04 PM] {
+  "internal": {
+    "path": "/home/linuxbrew/.linuxbrew/bin/python3",
+    "id": "/home/linuxbrew/.linuxbrew/bin/python3",
+    "executable": {
+      "uri": {
+        "$mid": 1,
+        "path": "/home/linuxbrew/.linuxbrew/bin/python3",
+        "scheme": "file"
+      },
+      "bitness": "64-bit",
+      "sysPrefix": "/home/linuxbrew/.linuxbrew/opt/python@3.14"
+    },
+    "version": {
+      "sysVersion": "3.14.3.final.0",
+      "major": 3,
+      "minor": 14,
+      "micro": 3
+    },
+    "tools": []
+  },
+  "id": "/home/linuxbrew/.linuxbrew/bin/python3"
+}
+["INFO" - 6:32:04 PM] Python environment '/home/linuxbrew/.linuxbrew/bin/python3' does not have a modular.cfg file; assuming wheel installation.
+["ERROR" - 6:32:04 PM] Missing path /home/linuxbrew/.linuxbrew/opt/python@3.14/bin/mojo in venv.
+["ERROR" - 6:32:04 PM] Missing path /home/linuxbrew/.linuxbrew/opt/python@3.14/bin/mojo-lsp-server in venv.
+["ERROR" - 6:32:04 PM] Missing path /home/linuxbrew/.linuxbrew/opt/python@3.14/lib/python3.14/site-packages/modular/lib/libMojoLLDB.so in venv.
+["ERROR" - 6:32:04 PM] Missing path /home/linuxbrew/.linuxbrew/opt/python@3.14/bin/mblack in venv.
+["ERROR" - 6:32:04 PM] Missing path /home/linuxbrew/.linuxbrew/opt/python@3.14/bin/lldb-dap in venv.
+["ERROR" - 6:32:04 PM] Missing path /home/linuxbrew/.linuxbrew/opt/python@3.14/lib/python3.14/site-packages/modular/lib/lldb-visualizers in venv.
+["ERROR" - 6:32:04 PM] Missing path /home/linuxbrew/.linuxbrew/opt/python@3.14/bin/mojo-lldb in venv.
+["ERROR" - 6:32:04 PM] Missing path /home/linuxbrew/.linuxbrew/opt/python@3.14/lib/python3.14/site-packages/modular/bin/mojo in venv.
